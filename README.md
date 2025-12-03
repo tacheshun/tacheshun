@@ -1,7 +1,9 @@
 ### Hi there 👋 , I'm Marius
 
-🚀 Experienced software engineer and manager, with passion for building high-performant teams and APIs. 
+🚀 Experienced software engineer and engineering manager, with a passion for building high-performing teams and APIs.
 
-⚡ I have practical experience with different stacks and technologies such as Go, Python, Java, Postgres, Kafka, RabbitMQ, Redis, Kubernetes, AWS and Microsoft Azure in production environments. I was lucky to work in a multitude of domains such as cybersecurity, e-commerce, energy and recruiting, to name a few. 
- 
+⚡ Practical experience with various software stacks and technologies such as Go, Python, Postgres, RabbitMQ, distributed systems and microservices architecture. 
+
+🧑‍💻 Some experience with high-level services on all major hyperscalers such as AWS, Azure and GCP. 
+
 
