@@ -4,6 +4,4 @@
 
 ⚡ Practical experience with various software stacks and technologies such as Go, Python, Postgres, RabbitMQ, distributed systems and microservices architecture. 
 
-🧑‍💻 Some experience with high-level services on all major hyperscalers such as AWS, Azure and GCP. 
-
-
+🧑‍💻 Experience with all major hyperscalers such as AWS, Azure and GCP. 
