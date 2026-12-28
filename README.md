@@ -1,7 +1,12 @@
 ### Hi there 👋 , I'm Marius
 
-🚀 Experienced software engineer and engineering manager, with a passion for building high-performing teams and resilient products.
+🚀 Software engineer and engineering manager. I build high-performing teams and resilient products.
 
-⚡ Practical experience with various software stacks and technologies such as Go, Python, Postgres, RabbitMQ, distributed systems and microservices architecture. 
+🌱 Up next: an app that helps small businesses save customers before they cancel.
 
-🧑‍💻 Experience with agentic AI, Claude Code, Antigravity, Evals, SKILL development and hillclimbing. 
+⚡ Go, Python, Postgres, RabbitMQ, distributed systems, microservices.
+
+🤖 Agentic AI: Claude Code, Antigravity, Evals, agent skills, hillclimbing. 
+
+🔭 Building **Factorie** - see whether ChatGPT, Claude, Gemini and other AI assistants recommend your brand, who they name instead, and what to fix.
+
