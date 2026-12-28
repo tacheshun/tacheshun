@@ -4,4 +4,4 @@
 
 ⚡ Practical experience with various software stacks and technologies such as Go, Python, Postgres, RabbitMQ, distributed systems and microservices architecture. 
 
-🧑‍💻 Experience with all major hyperscalers such as AWS, Azure and GCP. 
+🧑‍💻 Experience with agentic AI, Claude Code, Antigravity, Evals, SKILL development and hillclimbing. 
